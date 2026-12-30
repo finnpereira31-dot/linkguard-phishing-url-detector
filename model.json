@@ -1,0 +1,41 @@
+{
+  "features": [
+    "url_length",
+    "count_dots",
+    "has_suspicious_words",
+    "count_slashes",
+    "has_at_symbol",
+    "count_digits",
+    "has_ip"
+  ],
+  "coefficients": [
+    -0.011368783404419401,
+    0.3843559494246343,
+    3.3847000225564967,
+    0.05956886150628876,
+    2.4259302680840635,
+    0.06026973200387968,
+    3.8705140317900355
+  ],
+  "intercept": -1.8022612569646583,
+  "threshold": 0.3,
+  "metrics": {
+    "dataset_size": 549346,
+    "training_size": 439476,
+    "test_size": 109870,
+    "accuracy": 0.7586784381541822,
+    "phishing_precision": 0.609743754887979,
+    "phishing_recall": 0.4236535080709605,
+    "phishing_f1": 0.4999434197125721,
+    "confusion_matrix": [
+      [
+        70102,
+        8483
+      ],
+      [
+        18031,
+        13254
+      ]
+    ]
+  }
+}
